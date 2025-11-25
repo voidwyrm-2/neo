@@ -1,0 +1,14 @@
+;str
+
+@print
+ DUP4 MEMR DUP
+ #00 EQ ;final TJMP
+ #0101 DEO
+ #00000001 ADD4
+ ;print JMP
+
+@final
+ #00 HLT
+
+@str
+ 00 'Hello 20 'World 0a 00

@@ -1,0 +1,13 @@
+.{
+    .name = .neo,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.15.1",
+    .paths = .{
+        "deps",
+        "src",
+        "build.zig",
+        "build.zig.zon",
+        "LICENSE",
+    },
+    .fingerprint = 0x788fdc133a3e7283,
+}
