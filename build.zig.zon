@@ -7,7 +7,7 @@
         "src",
         "build.zig",
         "build.zig.zon",
-        "LICENSE",
+        "license",
     },
     .fingerprint = 0x788fdc133a3e7283,
 }
